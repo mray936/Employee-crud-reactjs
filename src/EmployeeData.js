@@ -1,0 +1,20 @@
+export const EmployeeData = [
+    {
+        id:1,
+        firstname:"MArk",
+        lastname:"David",
+        age:30
+    },
+    {
+        id:2,
+        firstname:"MArooo",
+        lastname:"Davidooo",
+        age:35
+    },
+    {
+        id:3,
+        firstname:"MArking",
+        lastname:"Daviding",
+        age:40
+    }
+]
